@@ -1,4 +1,4 @@
-# Language-word-order-prediction
+# A7 - Language-word-order-prediction
 # Introduction
 Authors: Dmitrii Filkin and Karoliina Jõgi
 
@@ -15,5 +15,6 @@ As students on an MA programme in linguistics, we wanted to study something conn
 
 # The code files
 * "IDS2026_HW07.ipynb" - Includes description of initial dataset (and some visualizations), the project's benefit and objective.
-* "IDS2026_HW10.ipynb" - Includes comparison of the initial and prepared data, data spliting, training of the four main models (logistic regression and random forest, both with categorical and one-hot coding), and evaluation of the models and the importance of the features, also two visualizations of the results.
-* "project_code.ipynb" - Includes combining the initial data, data preparation and some testing of the models (including additional models without the unneeded predictors).
+* "IDS2026_HW10.ipynb" - Includes comparison of the initial ("full_table.csv") and the prepared data ("final_table.csv"), data spliting, training of the four main models (logistic regression and random forest, both with categorical and one-hot coding), and evaluation of the models and the importance of the features, also two visualizations of the results.
+* "project_code.ipynb" - Includes combining the initial data ("katse.xlsx" > "full_table.csv"), data preparation ("full_table.csv" > "final_table.csv") and some testing of the models (including additional models without the unneeded predictors).
+* (Data preparation is fully in project_code file, some model and evaluation code is only in HW10 (some also in project_file), all visualizations are in the HW files and the additional models are only in the project_code file.)
